@@ -18,7 +18,7 @@ organizations:
     url: 'https://asef.a-star.edu.sg/institutes/iaic'
 
 # Short bio (displayed in user profile at end of posts)
-bio: Research in embodiment-aware learning for humanoids and quadrupeds, focusing on perceptual locomotion, physical self-awareness, and multi-dimensional force sensors.
+bio: Research in embodiment-aware learning for humanoids and quadrupeds, focusing on perceptual locomotion, physical self-awareness, and novel multi-dimensional force sensors. By grounding robot control in environmental physics, his work enables legged systems to navigate complex urban and unstructured outdoor environments safely and autonomously.
 
 interests:
   - Learning-based quadruped locomotion
@@ -26,10 +26,12 @@ interests:
   - Terrain-aware robot navigation
   - Robot manipulation
   - Biomimetic robotics
+  - Physical Self-Awareness
+  - Humanoid Robotics
 
 education:
   courses:
-    - course: PhD in Mechanical Engineering
+    - course: PhD in Mechanical Engineering, Biomimetic Robotics Laboratory
       institution: Massachusetts Institute of Technology (MIT)
       year: 2018
     - course: MSc in Mechanical Engineering
@@ -64,7 +66,7 @@ social:
 #   link: files/cv.pdf
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
-email: ''
+email: 'michael_chuah@a-star.edu.sg, mcccxx@gmail.com'
 
 # Highlight the author in author lists? (true/false)
 highlight_name: false
@@ -75,6 +77,4 @@ user_groups:
   - Researchers
 ---
 
-Dr. Michael Chuah is a Senior Scientist and Team Lead within the Embodied AI & Robotics chapter at A*STAR's Institute of Advanced Intelligence and Computing. He drives research in embodiment-aware learning for humanoids and quadrupeds, with a focus on perceptual locomotion, physical self-awareness, and novel multi-dimensional force sensors.
-
-His work enables legged systems to navigate complex urban and unstructured outdoor environments safely and autonomously. Before joining A*STAR, he completed his PhD at MIT's Biomimetic Robotics Laboratory, where he worked on the MIT Cheetah robot.
+Dr. Michael Chuah is a Senior Scientist and Team Lead within the Embodied AI & Robotics chapter at A*STAR's Institute of Advanced Intelligence and Computing. He drives research in embodiment-aware learning for humanoids and quadrupeds, with a focus on perceptual locomotion, physical self-awareness, and novel multi-dimensional force sensors. By grounding robot control in environmental physics, his work enables legged systems to navigate complex urban and unstructured outdoor environments safely and autonomously.

@@ -10,9 +10,7 @@ sections:
     content:
       username: me
       text: |
-        I am currently leading a team in developing capabilities for quadruped robots. The focus is on using learning-based methods for perceptual locomotion and terrain-awareness, enabling legged robots to safely and robustly navigate both urban areas and unstructured outdoor environments.
-
-        My research interests lie at the intersection of legged locomotion and reinforcement learning, with the goal of encouraging widespread adoption of robots in society.
+        Dr. Michael Chuah is a Senior Scientist and Team Lead within the Embodied AI & Robotics chapter at A*STAR's Institute of Advanced Intelligence and Computing. He drives research in embodiment-aware learning for humanoids and quadrupeds, with a focus on perceptual locomotion, physical self-awareness, and novel multi-dimensional force sensors. By grounding robot control in environmental physics, his work enables legged systems to navigate complex urban and unstructured outdoor environments safely and autonomously.
       button:
         text: Download CV
         url: uploads/resume.pdf

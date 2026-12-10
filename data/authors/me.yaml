@@ -11,11 +11,13 @@ name:
 postnominals:
   - PhD
 status: {}
-role: Senior Scientist, Robotics & Autonomous Systems
+role: Senior Scientist & Team Lead
 bio: |
-  I am currently leading a team in developing capabilities for quadruped robots. The focus is on using learning-based methods for perceptual locomotion and terrain-awareness, enabling legged robots to safely and robustly navigate both urban areas and unstructured outdoor environments. My research interests lie at the intersection of legged locomotion and reinforcement learning, with the goal of encouraging widespread adoption of robots in society.
+  I am currently leading a team in developing capabilities for quadruped robots at IAIC. The focus is on embodiment-aware learning for humanoids and quadrupeds, with a focus on perceptual locomotion, physical self-awareness, and novel multi-dimensional force sensors. By grounding robot control in environmental physics, my work enables legged systems to navigate complex urban and unstructured outdoor environments safely and autonomously.
 
 affiliations:
+  - name: Institute of Advanced Intelligence and Computing (IAIC), A*STAR
+    url: https://asef.a-star.edu.sg/institutes/iaic
   - name: Agency for Science, Technology and Research (A*STAR)
     url: https://www.a-star.edu.sg/
   - name: Institute for Infocomm Research (I²R)
@@ -32,8 +34,11 @@ links:
     url: https://github.com/mcccxx
     label: GitHub
   - icon: at-symbol
+    url: mailto:michael_chuah@a-star.edu.sg
+    label: A*STAR Email
+  - icon: at-symbol
     url: mailto:mcccxx@gmail.com
-    label: E-mail Me
+    label: Personal Email
 
 interests:
   - Legged Locomotion
@@ -44,6 +49,9 @@ interests:
   - Robotic Perception
   - Digital Twins
   - Learning-Based Control
+  - Physical Self-Awareness
+  - Humanoid Robotics
+  - Biomimetic Robotics
 
 education:
   - degree: PhD in Mechanical Engineering
@@ -74,10 +82,17 @@ education:
       url: https://www.cmu.edu/me/current/undergraduate/deans-list-and-student-awards.html
 
 experience:
+  - role: Senior Scientist & Team Lead
+    org: A*STAR – Institute of Advanced Intelligence and Computing (IAIC)
+    location: Singapore
+    start: 2026-07-01
+    summary: |
+      Leading the Embodied AI & Robotics chapter at IAIC. Research in embodiment-aware learning for humanoids and quadrupeds, focusing on perceptual locomotion, physical self-awareness, and novel multi-dimensional force sensors.
   - role: Senior Scientist
     org: A*STAR – Institute for Infocomm Research (I²R)
     location: Singapore
     start: 2023-07-01
+    end: 2026-07-01
     summary: |
       Leading a team developing quadruped robot capabilities using learning-based methods for perceptual locomotion and terrain-awareness.
   - role: Research Scientist
