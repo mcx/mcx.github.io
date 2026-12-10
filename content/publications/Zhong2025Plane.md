@@ -14,4 +14,4 @@ tags: []
 featured: false
 ---
 
-This paper proposes a novel plane detection and ranking method that uses model information optimisation for improved geometric understanding of unstructured environments, enhancing legged robot navigation in complex indoor and outdoor settings.
+This paper proposes a novel plane detection and ranking method that uses model information optimisation for improved geometric understanding of unstructured environments, enhancing legged robot navigation in complex indoor and outdoor settings. [DOI: 10.1109/IROS60139.2025.11247515](https://doi.org/10.1109/IROS60139.2025.11247515)

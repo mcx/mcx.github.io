@@ -17,4 +17,4 @@ tags: []
 featured: false
 ---
 
-This study presents an efficient learning-based approach for robust multigait quadruped locomotion that minimizes the cost of transport across varying terrain types and speeds, improving energy efficiency in legged robot navigation.
+This study presents an efficient learning-based approach for robust multigait quadruped locomotion that minimizes the cost of transport across varying terrain types and speeds, improving energy efficiency in legged robot navigation. [DOI: 10.1631/FITEE.2401070](https://doi.org/10.1631/FITEE.2401070)
